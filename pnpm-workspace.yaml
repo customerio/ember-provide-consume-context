@@ -10,6 +10,12 @@ overrides:
   '@glimmer/validator': ^0.84.3
   form-data: 3.0.4
   handlebars: 4.7.9
+  'ws@>=7.0.0 <7.5.11': ^7.5.11
+  'ws@>=8.0.0 <8.21.0': ^8.21.0
+  'postcss@<8.5.12': ^8.5.12
+  '@xmldom/xmldom@>=0.7.0 <0.8.15': ^0.8.15
+  'compression@<1.8.2': ^1.8.2
+  'markdown-it@<14.3.3': ^14.3.3
 syncInjectedDepsAfterScripts:
   - build
 allowBuilds:
