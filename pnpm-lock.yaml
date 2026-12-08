@@ -453,8 +453,8 @@ importers:
         specifier: ^4.0.1
         version: 4.0.1
       '@ember/test-helpers':
-        specifier: ^5.4.2
-        version: 5.4.2(@babel/core@7.29.7)(@glint/template@1.7.7)
+        specifier: ^5.8.1
+        version: 5.8.1(@babel/core@7.29.7)(@glint/template@1.7.7)
       '@ember/test-waiters':
         specifier: ^4.1.1
         version: 4.1.1(@glint/template@1.7.7)
@@ -535,10 +535,10 @@ importers:
         version: 9.0.3
       ember-provide-consume-context:
         specifier: workspace:*
-        version: file:ember-provide-consume-context(@ember/test-helpers@5.4.2(@babel/core@7.29.7)(@glint/template@1.7.7))(@glimmer/component@2.1.1)(@glint/template@1.7.7)(ember-source@7.0.0(@glimmer/component@2.1.1))
+        version: file:ember-provide-consume-context(@ember/test-helpers@5.8.1(@babel/core@7.29.7)(@glint/template@1.7.7))(@glimmer/component@2.1.1)(@glint/template@1.7.7)(ember-source@7.0.0(@glimmer/component@2.1.1))
       ember-qunit:
         specifier: ^9.0.4
-        version: 9.0.4(@ember/test-helpers@5.4.2(@babel/core@7.29.7)(@glint/template@1.7.7))(@glint/template@1.7.7)(qunit@2.26.0)
+        version: 9.0.4(@ember/test-helpers@5.8.1(@babel/core@7.29.7)(@glint/template@1.7.7))(@glint/template@1.7.7)(qunit@2.26.0)
       ember-resolver:
         specifier: ^13.2.0
         version: 13.2.0
@@ -1591,8 +1591,8 @@ packages:
     peerDependencies:
       ember-source: '>= 4.0.0'
 
-  '@ember/test-helpers@5.4.2':
-    resolution: {integrity: sha512-ZT++x8DbixXgvxO00J064rzNcsn9WycMPisNvee6dg9u6G4Z1yx0Hc8HqUFBJP7NyxVKZCokHlRWRQuz9S6wvQ==}
+  '@ember/test-helpers@5.8.1':
+    resolution: {integrity: sha512-Evows+qT/hbqPOT/LehKgNc7miVnMoHz84haOOnsr8iAK3MT+CCVUcpJ8BgHMr8GPn1HFtHt++Y296Bj0myoyQ==}
 
   '@ember/test-waiters@3.1.0':
     resolution: {integrity: sha512-bb9h95ktG2wKY9+ja1sdsFBdOms2lB19VWs8wmNpzgHv1NCetonBoV5jHBV4DHt0uS1tg9z66cZqhUVlYs96KQ==}
@@ -11523,14 +11523,13 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  '@ember/test-helpers@5.4.2(@babel/core@7.29.7)(@glint/template@1.7.7)':
+  '@ember/test-helpers@5.8.1(@babel/core@7.29.7)(@glint/template@1.7.7)':
     dependencies:
-      '@ember/test-waiters': 3.1.0
+      '@ember/test-waiters': 4.1.1(@glint/template@1.7.7)
       '@embroider/addon-shim': 1.10.2
-      '@embroider/macros': 1.20.3(@glint/template@1.7.7)
       '@simple-dom/interface': 1.4.0
-      decorator-transforms: 2.2.0(@babel/core@7.29.7)
-      dom-element-descriptors: 0.5.0
+      decorator-transforms: 2.3.2(@babel/core@7.29.7)
+      dom-element-descriptors: 0.5.1
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
@@ -11723,7 +11722,7 @@ snapshots:
     dependencies:
       '@embroider/shared-internals': 2.5.1
       assert-never: 1.2.1
-      babel-import-util: 2.0.1
+      babel-import-util: 2.1.1
       ember-cli-babel: 7.26.11
       find-up: 5.0.0
       lodash: 4.17.21
@@ -11810,7 +11809,7 @@ snapshots:
 
   '@embroider/shared-internals@2.5.1':
     dependencies:
-      babel-import-util: 2.0.1
+      babel-import-util: 2.1.1
       debug: 4.4.3
       ember-rfc176-data: 0.3.18
       fs-extra: 9.1.0
@@ -16121,9 +16120,9 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-provide-consume-context@file:ember-provide-consume-context(@ember/test-helpers@5.4.2(@babel/core@7.29.7)(@glint/template@1.7.7))(@glimmer/component@2.1.1)(@glint/template@1.7.7)(ember-source@7.0.0(@glimmer/component@2.1.1)):
+  ember-provide-consume-context@file:ember-provide-consume-context(@ember/test-helpers@5.8.1(@babel/core@7.29.7)(@glint/template@1.7.7))(@glimmer/component@2.1.1)(@glint/template@1.7.7)(ember-source@7.0.0(@glimmer/component@2.1.1)):
     dependencies:
-      '@ember/test-helpers': 5.4.2(@babel/core@7.29.7)(@glint/template@1.7.7)
+      '@ember/test-helpers': 5.8.1(@babel/core@7.29.7)(@glint/template@1.7.7)
       '@embroider/addon-shim': 1.10.2
       '@embroider/macros': 1.20.3(@glint/template@1.7.7)
       '@glimmer/component': 2.1.1
@@ -16144,9 +16143,9 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-qunit@9.0.4(@ember/test-helpers@5.4.2(@babel/core@7.29.7)(@glint/template@1.7.7))(@glint/template@1.7.7)(qunit@2.26.0):
+  ember-qunit@9.0.4(@ember/test-helpers@5.8.1(@babel/core@7.29.7)(@glint/template@1.7.7))(@glint/template@1.7.7)(qunit@2.26.0):
     dependencies:
-      '@ember/test-helpers': 5.4.2(@babel/core@7.29.7)(@glint/template@1.7.7)
+      '@ember/test-helpers': 5.8.1(@babel/core@7.29.7)(@glint/template@1.7.7)
       '@embroider/addon-shim': 1.10.2
       '@embroider/macros': 1.20.3(@glint/template@1.7.7)
       qunit: 2.26.0
