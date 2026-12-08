@@ -16,6 +16,14 @@ overrides:
   '@xmldom/xmldom@>=0.7.0 <0.8.15': ^0.8.15
   'compression@<1.8.2': ^1.8.2
   'markdown-it@<14.3.3': ^14.3.3
+  '@babel/runtime': ^7.26.10
+  ansi-html: ^0.0.9
+  tmp: ^0.2.4
+  sane: ^5.0.1
+  find-yarn-workspace-root: ^2.0.0
+  clean-css-promise>clean-css: ^4.1.11
+  '@typescript-eslint/typescript-estree@6>minimatch': ^9.0.7
+  '@ember-tooling/blueprint-model>diff': ^8.0.3
 syncInjectedDepsAfterScripts:
   - build
 allowBuilds:
