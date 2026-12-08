@@ -16,7 +16,7 @@ overrides:
   sane: ^5.0.1
   find-yarn-workspace-root: ^2.0.0
   clean-css-promise>clean-css: ^4.1.11
-  '@typescript-eslint/typescript-estree>minimatch': ^9.0.7
+  '@typescript-eslint/typescript-estree@6>minimatch': ^9.0.7
   '@ember-tooling/blueprint-model>diff': ^8.0.3
 
 importers:
@@ -12736,7 +12736,7 @@ snapshots:
       '@typescript-eslint/types': 8.60.1
       '@typescript-eslint/visitor-keys': 8.60.1
       debug: 4.4.3
-      minimatch: 9.0.9
+      minimatch: 10.2.6
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)

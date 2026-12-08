@@ -16,7 +16,7 @@ overrides:
   sane: ^5.0.1
   find-yarn-workspace-root: ^2.0.0
   clean-css-promise>clean-css: ^4.1.11
-  '@typescript-eslint/typescript-estree>minimatch': ^9.0.7
+  '@typescript-eslint/typescript-estree@6>minimatch': ^9.0.7
   '@ember-tooling/blueprint-model>diff': ^8.0.3
 syncInjectedDepsAfterScripts:
   - build
